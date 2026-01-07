@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interactive Quiz</title>
+
+    <script>
+        function checkAnswer1() {
+            var ans = document.getElementById("q1").value;
+            if (ans == "WAD" || ans == "wad") {
+                document.getElementById("r1").innerHTML = "Correct!";
+            } else {
+                document.getElementById("r1").innerHTML = "Incorrect. The correct answer is WAD.";
+            }
+        }
+
+        function checkAnswer2() {
+            var ans = document.getElementById("q2").value;
+            if (ans == "WAD" || ans == "wad") {
+                document.getElementById("r2").innerHTML = "Correct!";
+            } else {
+                document.getElementById("r2").innerHTML = "Incorrect. The correct answer is WAD.";
+            }
+        }
+
+        function checkAnswer3() {
+            var ans = document.getElementById("q3").value;
+            if (ans == "WAD" || ans == "wad") {
+                document.getElementById("r3").innerHTML = "Correct!";
+            } else {
+                document.getElementById("r3").innerHTML = "Incorrect. The correct answer is WAD.";
+            }
+        }
+    </script>
+</head>
+
+<body>
+
+    <h2>Interactive Quiz</h2>
+    <p>What is the short form of 'Web Application Development'?</p>
+    <input type="text" id="q1">
+    <button onclick="checkAnswer1()">Submit</button>
+    <p id="r1"></p>
+
+    <h2>Interactive Quiz</h2>
+    <p>What is the short form of 'Web Application Development'?</p>
+    <input type="text" id="q2">
+    <button onclick="checkAnswer2()">Submit</button>
+    <p id="r2"></p>
+
+    <h2>Interactive Quiz</h2>
+    <p>What is the short form of 'Web Application Development'?</p>
+    <input type="text" id="q3" placeholder="Enter your answer here">
+    <button onclick="checkAnswer3()">Submit</button>
+    <p id="r3"></p>
+
+</body>
+</html>
